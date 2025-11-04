@@ -4,6 +4,8 @@
 
 参考ドキュメント: https://slpr.sakura.ne.jp/sikinote/docs/airsoft/
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/tinoue/airsoft_ballistics)
+
 ## 主な機能
 - **GUI**: Tkinter ベースの簡易 GUI を同梱（`airsoft_ballistics.py`）。
 - **弾道計算**: 空気抵抗・回転減衰を考慮した運動方程式を数値積分。

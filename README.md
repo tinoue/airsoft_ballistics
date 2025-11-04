@@ -4,6 +4,8 @@ A tool to numerically compute the trajectory of airsoft BBs. It provides a simpl
 
 Reference document: [Airsoft ballistics notes](https://slpr.sakura.ne.jp/sikinote/docs/airsoft/)
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/tinoue/airsoft_ballistics)
+
 ## Features
 - **GUI**: Simple Tkinter GUI (`airsoft_ballistics.py`).
 - **Ballistics**: Numerical integration of equations of motion with drag and spin decay.
